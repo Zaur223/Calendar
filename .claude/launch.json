@@ -1,0 +1,12 @@
+﻿{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Takvim",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--host"],
+      "cwd": "C:\\Users\\Hp\\OneDrive\\Belgeler\\front\\Takvim",
+      "port": 5173
+    }
+  ]
+}

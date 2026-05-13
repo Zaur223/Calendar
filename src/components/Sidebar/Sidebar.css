@@ -1,0 +1,261 @@
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: var(--shadow);
+  overflow-y: auto;
+  max-height: calc(100vh - 80px);
+}
+
+.sidebar-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.sidebar-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+/* Mini Calendar */
+.mini-calendar {}
+
+.mini-cal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.mini-month-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-transform: capitalize;
+}
+
+.mini-nav-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--text-mid);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  line-height: 1;
+}
+
+.mini-nav-btn:hover {
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.mini-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.mini-weekday {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-light);
+  text-align: center;
+  padding: 2px 0;
+  text-transform: uppercase;
+}
+
+.mini-day {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-dark);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+}
+
+.mini-day:hover {
+  background: var(--bg);
+}
+
+.mini-day-other-month {
+  color: var(--text-light);
+  opacity: 0.5;
+}
+
+.mini-day-today {
+  background: #eff4ff;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.mini-day-selected {
+  background: var(--primary) !important;
+  color: white !important;
+  font-weight: 700;
+}
+
+/* Categories */
+.categories-section {}
+
+.categories-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.category-item {}
+
+.category-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: background 0.12s;
+  text-align: left;
+}
+
+.category-toggle:hover {
+  background: var(--bg);
+}
+
+.category-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.category-label {
+  font-size: 13px;
+  color: var(--text-dark);
+  flex: 1;
+  transition: opacity 0.2s;
+}
+
+.category-eye {
+  font-size: 8px;
+  color: var(--text-light);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.category-toggle:hover .category-eye {
+  opacity: 1;
+}
+
+/* Upcoming Events */
+.upcoming-section {}
+
+.upcoming-empty {
+  font-size: 12px;
+  color: var(--text-light);
+  text-align: center;
+  padding: 12px 0;
+}
+
+.upcoming-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.upcoming-item {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.upcoming-dot-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.upcoming-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.upcoming-connector {
+  width: 1px;
+  flex: 1;
+  background: var(--border);
+  margin-top: 4px;
+  min-height: 14px;
+}
+
+.upcoming-item:last-child .upcoming-connector {
+  display: none;
+}
+
+.upcoming-info {
+  flex: 1;
+  padding-bottom: 10px;
+}
+
+.upcoming-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 3px;
+  line-height: 1.3;
+}
+
+.upcoming-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.upcoming-time {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+.upcoming-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 20px;
+}
+
+.upcoming-badge-today {
+  background: #fff3e0;
+  color: #f57c00;
+}
